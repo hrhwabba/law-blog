@@ -2,8 +2,8 @@
 
 내용증명·소액심판·임금체불·전세 분쟁 절차 정리 — 생활 법률·노무·분쟁 절차 안내 블로그.
 
-- 사이트: https://hrhwabba.github.io/law-blog/
-- 예정 도메인: https://law.hrhw-lv.com
+- 사이트: https://law.hrhw-lv.com/
+- GitHub Pages 주소: https://hrhwabba.github.io/law-blog/ (커스텀 도메인으로 리디렉션됨)
 - 정적 사이트: 순수 HTML/CSS (Jekyll 미사용, `.nojekyll` 포함)
 
 ## 구조
@@ -28,13 +28,12 @@ assets/favicon.svg          파비콘
   - 상단 `1111111111`, 중단 `2222222222`, 하단 `3333333333`
 - `ads.txt`에 승인된 판매자 정보가 들어 있습니다.
 
-## 도메인 연결
+## 도메인 연결 상태
 
-1. 저장소 루트에 `CNAME` 파일을 만들고 `law.hrhw-lv.com`을 한 줄 적습니다.
-2. DNS에서 `law` 서브도메인을 `hrhwabba.github.io`로 CNAME 연결합니다.
-3. GitHub 저장소 Settings → Pages에서 Custom domain을 등록하고 HTTPS를 켭니다.
-4. 모든 HTML의 canonical·og:url, `sitemap.xml`, `robots.txt`에서
-   `https://hrhwabba.github.io/law-blog/`를 `https://law.hrhw-lv.com/`로 바꿉니다.
+- `CNAME` 파일에 `law.hrhw-lv.com`가 들어 있고, GitHub Pages 커스텀 도메인도 설정되어 있습니다.
+- DNS: `law.hrhw-lv.com`의 A 레코드가 GitHub Pages IP(185.199.108.153 ~ .111.153)를 가리킵니다.
+- 모든 페이지의 canonical·og:url, `sitemap.xml`, `robots.txt`는 `https://law.hrhw-lv.com/` 기준입니다.
+- 저장소 Settings → Pages에서 **Enforce HTTPS**를 켜면 http 접속이 https로 넘어갑니다.
 
 ## 글 추가
 
